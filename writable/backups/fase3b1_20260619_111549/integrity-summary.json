@@ -1,0 +1,43 @@
+﻿{
+    "Backup":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549",
+    "Files":  [
+                  {
+                      "Path":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549\\rise_crm.sql",
+                      "Created":  "2026-06-19T11:15:49",
+                      "Size":  398440,
+                      "SHA256":  "dea423a08020ea9ed53ab50f902564726ea54242c3ddb7e370067fb8e8bf66ca"
+                  },
+                  {
+                      "Path":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549\\grupo_donato_gestao.zip",
+                      "Created":  "2026-06-19T11:15:51",
+                      "Size":  319388,
+                      "SHA256":  "70e6309ecdc68bd53782d2451edad76e197c24fa62185a8897f68969dcabe638"
+                  }
+              ],
+    "Trees":  [
+                  {
+                      "Name":  "siamesa",
+                      "Files":  41,
+                      "TreeSHA256":  "b827942b3a5aaa3c3f0f85774a088aee837b6bc9008134b1d99ad1ded7d6d167",
+                      "Manifest":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549\\integrity\\siamesa.csv"
+                  },
+                  {
+                      "Name":  "rise-app",
+                      "Files":  3919,
+                      "TreeSHA256":  "cdd1b48eafe0f06b94f352a9b80ab38e58cc9ea95fd14c87f2d90d29dfcf692f",
+                      "Manifest":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549\\integrity\\rise-app.csv"
+                  },
+                  {
+                      "Name":  "rise-system",
+                      "Files":  630,
+                      "TreeSHA256":  "ad1813f043175c079a2a55598408e542bfe8108380f64d3aaafb78c14cbd3c2d",
+                      "Manifest":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549\\integrity\\rise-system.csv"
+                  },
+                  {
+                      "Name":  "schema-001-021",
+                      "Files":  21,
+                      "TreeSHA256":  "08364aef59546fd76cdd9654b0a31aeac5b80ee6d33c4a0d2233b06a3787fee0",
+                      "Manifest":  "C:\\xampp\\htdocs\\rise\\writable\\backups\\fase3b1_20260619_111549\\integrity\\schema-001-021.csv"
+                  }
+              ]
+}

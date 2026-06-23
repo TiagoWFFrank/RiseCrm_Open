@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep -l \"class.*Hooks\")",
+      "Bash(sed -n '/^CREATE TABLE.*items/,/ENGINE=/p' \"C:\\\\xampp\\\\htdocs\\\\rise\\\\install_disabled_20260608_104505\\\\database.sql\" | head -40)",
+      "Bash(awk '/public function save_aluno/,/^    public function / {print NR\": \"$0}' \"C:\\\\xampp\\\\htdocs\\\\rise\\\\plugins\\\\Siamesa_gerencial_plugin-main\\\\Controllers\\\\Bombeiros.php\")",
+      "Bash(awk -F: '{if \\(NR>1\\) print prev_line \"-\" NR\": \" prev_method \" = \" NR-prev_line_num \" lines\"; prev_line=$0; prev_line_num=$1; prev_method=$2} END {print prev_line \"-END: \" prev_method \" = \" 5116-prev_line_num \" lines\"}')",
+      "Bash(php spark *)",
+      "Bash(php plugins/grupo_donato_gestao/Tests/cli.php install)",
+      "Bash(grep -rn 'hooks = new\\\\|global $hooks\\\\|$hooks =' app/Config/Events.php app/Config/RiseHooks.php app/Config/RiseCustomHooks.php app/Helpers/plugin_helper.php)",
+      "Bash(php -r ' *)",
+      "Bash(php plugins/grupo_donato_gestao/Tests/cli.php selftest)",
+      "Bash(bash plugins/grupo_donato_gestao/Tests/concurrency.sh)",
+      "Bash(php -r '$m=new mysqli\\(\"localhost\",\"root\",\"\",\"rise_crm\"\\);foreach\\([\"rise_gd_schema_versions\",\"rise_gd_units\",\"rise_gd_business_areas\"] as $t\\){$r=$m->query\\(\"SELECT COUNT\\(*\\) c FROM $t WHERE 1\"\\);$c=$r->fetch_assoc\\(\\);echo \"  $t = \".$c[\"c\"].\"\\\\n\";}')",
+      "Bash(cd /c/xampp/htdocs/rise/plugins/grupo_donato_gestao && find . -type f -name \"*.php\" | head -50)",
+      "Read(//c/c/xampp/htdocs/rise/plugins/**)",
+      "Bash(xargs grep -l \"validate\\\\|is_duplicate\")",
+      "Bash(php --version)",
+      "Bash(php plugins/grupo_donato_gestao/Tests/cli.php uninstallcheck)",
+      "Bash(sed -i 's/\\\\$pr->resolve\\(\\\\[\"product_id\"=>\\\\$p\\\\[\"id\"\\\\]/\\\\$pr->resolve\\([\"price_list_id\"=>$list[\"id\"],\"product_id\"=>$p[\"id\"]/g; s/\\\\$pr->resolve\\(\\\\[\"product_id\"=>99999999/\\\\$pr->resolve\\([\"price_list_id\"=>$list[\"id\"],\"product_id\"=>99999999/g' gd_tmp_smoke.php)",
+      "Bash(php gd_tmp_smoke.php)",
+      "Bash(php -l plugins/grupo_donato_gestao/index.php)",
+      "Bash(php -l plugins/grupo_donato_gestao/Config/Permissions.php)",
+      "Bash(php -l plugins/grupo_donato_gestao/Database/Seeds/CatalogSeeder.php)",
+      "Bash(php c:/xampp/htdocs/rise/gd_tmp_seedcheck.php)",
+      "Bash(php -l plugins/grupo_donato_gestao/Language/portuguese/default_lang.php)",
+      "Bash(php -r '$a=require \"plugins/grupo_donato_gestao/Language/portuguese/default_lang.php\"; echo \"total keys: \".count\\($a\\).\"\\\\n\";')"
+    ],
+    "additionalDirectories": [
+      "C:\\xampp\\htdocs\\rise\\install_disabled_20260608_104505"
+    ]
+  }
+}
