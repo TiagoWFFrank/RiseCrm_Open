@@ -1,0 +1,71 @@
+name: risecrm
+
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME:?DB_NAME is required}
+      MARIADB_USER: ${DB_USER:?DB_USER is required}
+      MARIADB_PASSWORD: ${DB_PASSWORD:?DB_PASSWORD is required}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?DB_ROOT_PASSWORD is required}
+    command:
+      - --character-set-server=utf8mb3
+      - --collation-server=utf8mb3_unicode_ci
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  php:
+    build:
+      context: .
+      dockerfile: deploy/php/Dockerfile
+    restart: unless-stopped
+    working_dir: /srv
+    volumes:
+      - ./:/srv
+      - ./deploy/php/zz-app.ini:/usr/local/etc/php/conf.d/zz-app.ini:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  meta-leads-worker:
+    build:
+      context: .
+      dockerfile: deploy/php/Dockerfile
+    restart: unless-stopped
+    working_dir: /srv
+    command:
+      - sh
+      - -lc
+      - while :; do php /srv/plugins/Green_meta_leads/queue_worker.php || true; sleep 60; done
+    volumes:
+      - ./:/srv
+      - ./deploy/php/zz-app.ini:/usr/local/etc/php/conf.d/zz-app.ini:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./:/srv:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - php
+
+volumes:
+  db-data:
+  caddy-data:
+  caddy-config:

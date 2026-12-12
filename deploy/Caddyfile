@@ -1,0 +1,31 @@
+crm.greenconsultoria.com.br {
+	encode zstd gzip
+	root * /srv
+
+	@publicFiles path /files/system/* /files/profile_images/*
+	handle @publicFiles {
+		file_server
+	}
+
+	@assets path /assets/*
+	handle @assets {
+		file_server
+	}
+
+	@private path /app* /system* /writable* /plugins* /documentation* /files* /deploy* /.git* /.env* /install*
+	handle @private {
+		respond 404
+	}
+
+	handle {
+		php_fastcgi php:9000
+	}
+
+	# Meta sends the verify token in the query string; never write it to access logs.
+	log_skip /green_meta_leads/webhook
+
+	log {
+		output stdout
+		format console
+	}
+}

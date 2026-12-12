@@ -1,3 +1,4 @@
+/\.env
 /writable/chrome-green-check/
 /writable/cache/*
 !/writable/cache/index.html

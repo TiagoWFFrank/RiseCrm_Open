@@ -1,15 +1,15 @@
-$green-institutional: #082a52;
-$green-deep: #03182f;
-$green-leaf: #d2a63a;
-$green-leaf-light: #e0bd63;
-$green-ice: #ffffff;
-$green-gray-light: #9fb2c9;
-$green-graphite: #0a2240;
-$green-sand: #f2ede2;
-$green-institutional-focus: #0e3a6b;
-$green-institutional-hover: #06203f;
-$green-soft-surface: #0e3a6b;
-$green-soft-border: #14457d;
+$green-institutional: #2D4E23;
+$green-deep: #1B3218;
+$green-leaf: #5D8136;
+$green-leaf-light: #8BAE5A;
+$green-ice: #F7FAF6;
+$green-gray-light: #B8C9B3;
+$green-graphite: #263126;
+$green-sand: #E7E1D2;
+$green-institutional-focus: #34592A;
+$green-institutional-hover: #243F1C;
+$green-soft-surface: #314A2A;
+$green-soft-border: #3A5632;
 $green-danger: #9B3D2E;
 
 $white: $green-ice;
@@ -28,7 +28,7 @@ $placeholder-color: $green-gray-light;
 $primary-color: $green-leaf;
 $primary-hover-color: $green-leaf-light;
 $input-box-color: $theme-color-focus;
-$input-focus-color: #0a2a4f;
+$input-focus-color: #20391C;
 $scrollbar-color: $green-soft-surface;
 $light-default-border: $green-institutional;
 html,
@@ -288,7 +288,7 @@ pre {
     }
 
     span {
-        color: #9fb2c9 !important;
+        color: #B8C9B3 !important;
     }
 }
 
@@ -497,14 +497,14 @@ pre {
 }
 
 .btn-secondary {
-    background-color: #0e3a6b !important;
-    border-color: #0e3a6b !important;
+    background-color: #365D2B !important;
+    border-color: #365D2B !important;
     color: $body-text-color !important;
 
     &:hover,
     &:active,
     &:focus {
-        background-color: #0e3a6b !important;
+        background-color: #34592A !important;
         color: $body-text-color !important;
     }
 }
@@ -570,13 +570,13 @@ pre {
 }
 
 .bg-success {
-    background-color: #d2a63a !important;
-    color: #03182f;
+    background-color: #5D8136 !important;
+    color: #1B3218;
 }
 
 .bg-dark-success {
-    background: #d2a63a;
-    color: #03182f;
+    background: #5D8136;
+    color: #1B3218;
 }
 
 .bg-off-white {
@@ -759,7 +759,7 @@ pre {
 
 #timeline {
     &:before {
-        background-image: linear-gradient(to top, #0a2240 0.1%, #0a2240 1%, #0a2240 99%);
+        background-image: linear-gradient(to top, #263126 0.1%, #263126 1%, #263126 99%);
     }
 
     .post-content {
@@ -903,8 +903,8 @@ pre {
     &:hover,
     &:active,
     &:focus {
-        color: #ffffff !important;
-        background: #03182f;
+        color: #F7FAF6 !important;
+        background: #1B3218;
     }
 }
 
@@ -913,7 +913,7 @@ pre {
 }
 
 .icon-fill-secondary {
-    fill: #e0bd63 !important;
+    fill: #8BAE5A !important;
 }
 
 .box-title {
@@ -1051,7 +1051,7 @@ pre {
 
     .loading {
         border: solid 2px $link-color;
-        border-top-color: #ffffff;
+        border-top-color: #F7FAF6;
     }
 }
 
@@ -1165,21 +1165,21 @@ td {
 
     &.selected {
         &:hover {
-            background-color: #9fb2c9;
+            background-color: #B8C9B3;
         }
     }
 
     &.active {
-        background: #d2a63a !important;
+        background: #5D8136 !important;
 
         &:hover {
-            background: #d2a63a !important;
+            background: #5D8136 !important;
         }
     }
 
     &.today {
         &:hover {
-            background-color: #f2ede2 !important;
+            background-color: #E7E1D2 !important;
         }
     }
 
@@ -1364,7 +1364,7 @@ td {
         }
 
         &:hover td {
-            background: #082a52;
+            background: #2D4E23;
         }
     }
 }
@@ -1384,7 +1384,7 @@ table.dataTable {
         th,
         td {
             border: 1px solid $border-color;
-            background-color: #082a52;
+            background-color: #2D4E23;
         }
     }
 
@@ -1540,12 +1540,12 @@ table.dataTable>tbody>tr.child ul.dtr-details>li {
     .delete {
         &:not(.dropdown-item) {
             background: $border-color;
-            color: #9fb2c9;
+            color: #B8C9B3;
             border-color: $border-color;
 
             &:hover {
                 color: $white !important;
-                border-color: #d2a63a !important;
+                border-color: #5D8136 !important;
             }
         }
     }
@@ -1618,7 +1618,7 @@ table {
 
 .popover-arrow {
     &:after {
-        border-right-color: #9fb2c9 !important;
+        border-right-color: #B8C9B3 !important;
     }
 }
 
@@ -1661,7 +1661,7 @@ table {
 
     table {
         &.header-style {
-            color: #0a2240 !important;
+            color: #263126 !important;
         }
     }
 }
@@ -1849,8 +1849,8 @@ input[type="color"] {
 }
 
 .alert-warning {
-    background-color: #f2ede2 !important;
-    color: #03182f;
+    background-color: #E7E1D2 !important;
+    color: #1B3218;
 }
 
 .folder-item-content {
@@ -1952,7 +1952,7 @@ input[type="color"] {
     &:active {
         background-color: $body-text-color !important;
         border-color: $body-text-color !important;
-        color: #9fb2c9 !important;
+        color: #B8C9B3 !important;
     }
 }
 
@@ -2293,7 +2293,7 @@ i.online {
         }
 
         .dropdown-menu {
-            color: #e0bd63 !important;
+            color: #8BAE5A !important;
             background-color: $white !important;
             box-shadow: 0 0 15px rgba(0, 0, 0, 0.1) !important;
 
@@ -2301,8 +2301,8 @@ i.online {
 
                 pre,
                 blockquote {
-                    background-color: #0e3a6b !important;
-                    color: #9fb2c9 !important;
+                    background-color: #314A2A !important;
+                    color: #B8C9B3 !important;
                 }
 
                 h1,
@@ -2310,13 +2310,13 @@ i.online {
                 h3,
                 h4,
                 a {
-                    color: #e0bd63 !important;
+                    color: #8BAE5A !important;
                 }
 
                 &:hover,
                 &:focus,
                 &:active {
-                    background-color: #0e3a6b !important;
+                    background-color: #314A2A !important;
                 }
             }
         }
@@ -2325,10 +2325,10 @@ i.online {
         &.note-airframe {
             .note-btn {
                 background-color: $white !important;
-                color: #9fb2c9 !important;
+                color: #B8C9B3 !important;
 
                 &:hover {
-                    background-color: #ffffff !important;
+                    background-color: #F7FAF6 !important;
                 }
             }
         }

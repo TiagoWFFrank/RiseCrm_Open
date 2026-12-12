@@ -95,7 +95,9 @@ if (!function_exists('load_css')) {
         $version = get_setting("app_version");
 
         foreach ($array as $uri) {
-            echo "<link rel='stylesheet' type='text/css' href='" . base_url($uri) . "?v=$version' />";
+            $asset_path = FCPATH . ltrim((string) parse_url($uri, PHP_URL_PATH), "/");
+            $asset_version = is_file($asset_path) ? filemtime($asset_path) : $version;
+            echo "<link rel='stylesheet' type='text/css' href='" . base_url($uri) . "?v=$version-$asset_version' />";
         }
     }
 }
@@ -113,7 +115,9 @@ if (!function_exists('load_js')) {
         $version = get_setting("app_version");
 
         foreach ($array as $uri) {
-            echo "<script type='text/javascript'  src='" . base_url($uri) . "?v=$version'></script>";
+            $asset_path = FCPATH . ltrim((string) parse_url($uri, PHP_URL_PATH), "/");
+            $asset_version = is_file($asset_path) ? filemtime($asset_path) : $version;
+            echo "<script type='text/javascript'  src='" . base_url($uri) . "?v=$version-$asset_version'></script>";
         }
     }
 }
